@@ -64,9 +64,9 @@ def _stripe_configured() -> bool:
 PRICING = {
     "retainer": {"label": "Non-refundable deposit", "amount": 200, "note": "Save your date in advance"},
     "packages": [
-        {"id": "basic", "name": "Basic", "price": 899, "hours": 4, "includes": "DJ + professional sound system + wireless microphones"},
-        {"id": "signature", "name": "Signature", "price": 1500, "hours": 5, "includes": "Full event DJ + pro sound + dance-floor lighting + event setup"},
-        {"id": "premium", "name": "Premium", "price": 2500, "hours": 6, "includes": "DJ + backup setup + dance-floor lighting + uplighting + crowd-reading transitions"},
+        {"id": "basic", "name": "Basic", "price": 899, "hours": 4, "includes": "DJ + professional sound system + wireless microphones. For weddings: ceremony only, not the reception"},
+        {"id": "signature", "name": "Signature", "price": 2000, "hours": 5, "includes": "Ceremony + reception (5 hrs total), full event DJ + MC, pro sound, DJ gig lighting, event setup"},
+        {"id": "premium", "name": "Premium", "price": 3000, "hours": 6, "includes": "DJ + backup setup + DJ gig lighting + uplighting + crowd-reading transitions"},
     ],
     "addons": [
         {"id": "extra_hour", "name": "Extra hour", "price": 225, "note": "Per extra hour"},
