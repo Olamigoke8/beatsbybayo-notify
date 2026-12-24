@@ -512,16 +512,20 @@
     function buildMockDB() {
       return {
         pricing: {
-          retainer: { amount: 200, label: 'booking retainer', note: 'due at signing, applied to your balance' },
+          retainer: { amount: 200, label: 'Non-refundable deposit', note: 'Save your date in advance' },
           packages: [
-            { name: 'Basic', price: 795, hours: 4, includes: 'DJ + MC, pro sound, dance-floor lighting' },
-            { name: 'Signature', price: 1195, hours: 6, includes: 'Everything in Basic, plus uplighting and wireless mic' },
-            { name: 'Premium', price: 1795, hours: 8, includes: 'Everything in Signature, plus dancing-on-clouds effect' }
+            { name: 'Basic', price: 899, hours: 4, includes: 'DJ + professional sound system + wireless microphones. For weddings: ceremony only, not the reception' },
+            { name: 'Signature', price: 2000, hours: 5, includes: 'Ceremony + reception (5 hrs total), full event DJ + MC, pro sound, DJ gig lighting, event setup' },
+            { name: 'Premium', price: 3000, hours: 6, includes: 'DJ + backup setup + DJ gig lighting + uplighting + crowd-reading transitions' }
           ],
           addons: [
-            { name: 'Extra hour', price: 150, note: 'per additional hour', admin_only: false },
-            { name: 'Ceremony sound', price: 295, note: 'separate setup for vows', admin_only: false },
-            { name: 'Travel fee', price: 100, note: 'outside 50-mile radius', admin_only: true }
+            { name: 'Extra hour', price: 225, note: 'Per extra hour', admin_only: false },
+            { name: 'Ceremony sound', price: 350, note: 'Plus hourly rate', admin_only: false },
+            { name: 'Uplighting', price: 350, note: '', admin_only: false },
+            { name: 'Dance-floor lighting', price: 250, note: '', admin_only: false },
+            { name: 'Additional wireless mic', price: 50, note: '', admin_only: false },
+            { name: 'Dancing on the clouds', price: 400, note: '', admin_only: true },
+            { name: 'Premium dance-floor lighting', price: 600, note: '', admin_only: true }
           ]
         },
         inquiries: [
